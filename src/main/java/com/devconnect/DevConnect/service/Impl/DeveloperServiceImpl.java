@@ -1,15 +1,15 @@
 package com.devconnect.DevConnect.service.Impl;
 
-import com.devconnect.DevConnect.model.Developer;
-import com.devconnect.DevConnect.service.DeveloperService;
-import org.springframework.stereotype.Component;
-import org.springframework.stereotype.Service;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
+
+import org.springframework.stereotype.Service;
+
+import com.devconnect.DevConnect.model.Developer;
+import com.devconnect.DevConnect.service.DeveloperService;
 
 @Service
 public class DeveloperServiceImpl implements DeveloperService {
